@@ -66,7 +66,7 @@ https://akomljen.com/get-kubernetes-cluster-metrics-with-prometheus-in-5-minutes
 ## Testing
 
 We need an automated testing framework where we can put in test to simulate a bunch of users.
-Maybe like this: https://httpd.apache.org/docs/2.4/programs/ab.html ?
+Maybe this could be cool: http://jmeter.apache.org/
 But we need to do more complicated things, like have the clients run
 programs or make graphs.
 
